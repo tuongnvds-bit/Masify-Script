@@ -1,0 +1,64 @@
+{
+  "job_name": "example_intake_4levels",
+  "video_duration": 43.33,
+  "keep_original_audio": [
+    [
+      2.1,
+      3.6
+    ],
+    [
+      6.6,
+      10.1
+    ],
+    [
+      13.2,
+      16.9
+    ],
+    [
+      21.2,
+      25.2
+    ],
+    [
+      29.5,
+      33.7
+    ]
+  ],
+  "scenes": [
+    {
+      "ts": "00:00.0 - 00:02.1",
+      "dur": 2.1,
+      "orig": "Just for reference, this is my nose before.",
+      "es": "Mira cómo es mi nariz antes."
+    },
+    {
+      "ts": "00:03.8 - 00:06.5",
+      "dur": 2.7,
+      "orig": "If you are slightly congested, this is level one.",
+      "es": "Si tienes algo de congestión, nivel uno."
+    },
+    {
+      "ts": "00:10.3 - 00:13.1",
+      "dur": 2.8,
+      "orig": "If you snore or are a mouth breather, this is level two.",
+      "es": "Si roncas o respiras por la boca, nivel dos."
+    },
+    {
+      "ts": "00:17.0 - 00:21.1",
+      "dur": 4.1,
+      "orig": "If you feel like you're breathing through a straw every day and it's affecting your daily life, level three.",
+      "es": "Si sientes que respiras por una pajita cada día, nivel tres."
+    },
+    {
+      "ts": "00:25.3 - 00:29.4",
+      "dur": 4.1,
+      "orig": "If you have a nasal valve collapse or a deviated septum like I do, level four.",
+      "es": "Si tienes colapso nasal o tabique desviado como yo, nivel cuatro."
+    },
+    {
+      "ts": "00:33.8 - 00:43.0",
+      "dur": 9.2,
+      "orig": "I feel like I have a whole new nose. There's a reason that the pro athletes are using this, it opens up your nasal passage by 80% to give you more oxygen with each breath. Game changer.",
+      "es": "Siento que estreno nariz. Por algo lo usan atletas pro: abre tus fosas un 80% para darte más oxígeno al respirar. Brutal."
+    }
+  ]
+}

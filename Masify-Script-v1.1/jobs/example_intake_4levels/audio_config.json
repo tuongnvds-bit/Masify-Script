@@ -1,0 +1,54 @@
+{
+  "job_name": "example_intake_4levels",
+  "video_duration_seconds": 43.33,
+  "audio_mode": "selective_keep",
+  "fade_seconds": 0.1,
+  "tts_voice_recommendation": {
+    "voice_type": "female_ugc_es_ES",
+    "speed": 1.08
+  },
+  "keep_original_audio": [
+    [
+      2.1,
+      3.6
+    ],
+    [
+      6.6,
+      10.1
+    ],
+    [
+      13.2,
+      16.9
+    ],
+    [
+      21.2,
+      25.2
+    ],
+    [
+      29.5,
+      33.7
+    ]
+  ],
+  "keep_original_audio_breath_only": [
+    [
+      2.1,
+      3.6
+    ],
+    [
+      8.6,
+      10.1
+    ],
+    [
+      15.4,
+      16.9
+    ],
+    [
+      23.6,
+      25.2
+    ],
+    [
+      30.9,
+      33.7
+    ]
+  ]
+}
